@@ -35,6 +35,13 @@ Each of these was said more than once. Do not make her say them again.
   labels, no washed-out images behind copy.
 - **Short answers.** Do the thing and show it. No explanations of why unless
   she asks.
+- **Reference images are references.** They are not perfect. Follow what she
+  says about them over what they show. Do not copy their flaws, and do not ask
+  where they came from.
+- **What she says, when she says it, is the instruction.** Act on it in that
+  reply.
+- **Nothing sits on top of her logo.** When a hero photo carries the logo
+  lockup, the text box goes directly below the photo, not over it.
 
 ---
 

@@ -41,7 +41,8 @@ Each of these was said more than once. Do not make her say them again.
 - **What she says, when she says it, is the instruction.** Act on it in that
   reply.
 - **Never use the word "touch"** in any form (touch, touched, touches, "Get in
-  Touch"). Not in copy, buttons, links, or replies to her.
+  Touch"). Not in copy, buttons, links, or replies to her. **Replace it with
+  "connect" or a variation** (Connect, connected, connects, connection).
 - **Nothing sits on top of her logo.** When a hero photo carries the logo
   lockup, the text box goes directly below the photo, not over it.
 

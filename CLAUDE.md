@@ -25,7 +25,7 @@ Each of these was said more than once. Do not make her say them again.
   Deep olive #3F402A · Khaki #A9A499. No invented tints.
 - **Her logo, her photographs.** Use the supplied files. Never substitute an
   imitation logo, a placeholder, or a different image.
-- **Do not touch the announcement bar** on the live site.
+- **Leave the announcement bar alone** on the live site.
 - **Build what she specified.** Use the designs, text, and images she has
   given. Where something is not specified, leave it visibly empty and say so —
   do not fill the gap with a guess.
@@ -40,6 +40,8 @@ Each of these was said more than once. Do not make her say them again.
   where they came from.
 - **What she says, when she says it, is the instruction.** Act on it in that
   reply.
+- **Never use the word "touch"** in any form (touch, touched, touches, "Get in
+  Touch"). Not in copy, buttons, links, or replies to her.
 - **Nothing sits on top of her logo.** When a hero photo carries the logo
   lockup, the text box goes directly below the photo, not over it.
 

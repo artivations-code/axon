@@ -43,6 +43,11 @@ Each of these was said more than once. Do not make her say them again.
 - **Never use the word "touch"** in any form (touch, touched, touches, "Get in
   Touch"). Not in copy, buttons, links, or replies to her. **Replace it with
   "connect" or a variation** (Connect, connected, connects, connection).
+- **The desk photo is for file discovery.** The person at the desk with the
+  adoption file open goes with Open Files / File Discovery. It is not for
+  Professionals + Community.
+- **Tiles in the same row are the same size.** No tile stretched larger than
+  its neighbors at any width.
 - **Nothing sits on top of her logo.** When a hero photo carries the logo
   lockup, the text box goes directly below the photo, not over it.
 

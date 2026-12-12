@@ -6,6 +6,38 @@ re-punctuate, retitle, or "improve" it. If a change is needed, Katy authors it.
 
 ---
 
+## Standing rules — from Katy. Apply everywhere, every time.
+
+Each of these was said more than once. Do not make her say them again.
+
+- **Never separate photographs from their text.** Text sits inside the image —
+  hero, cards, audience tiles, service tiles, Support entries — on every page
+  and at every width. No photo in one box with its words in another.
+- **Across the lifespan.** The practice serves people at every age. Never lead
+  with or prioritize children. The label is "Adoptees Across the Lifespan."
+- **The nav item is "Support."** Not "Find Support."
+- **"Ways We Help" is content on the Support page.** It is not its own page or
+  nav item.
+- **No redundancy.** One "Begin With a 15-Minute Call" at the top of the page.
+  Do not repeat it in the hero, and do not add explanatory notes about it.
+- **Brand palette only.** Clay #9E6758 · Slate #3E3F46 · Charcoal #2D2C2A ·
+  White #FFFFFF · Bone white #E2E2E2 · Light slate #9EA7B0 · Olive #6E7255 ·
+  Deep olive #3F402A · Khaki #A9A499. No invented tints.
+- **Her logo, her photographs.** Use the supplied files. Never substitute an
+  imitation logo, a placeholder, or a different image.
+- **Do not touch the announcement bar** on the live site.
+- **Build what she specified.** Use the designs, text, and images she has
+  given. Where something is not specified, leave it visibly empty and say so —
+  do not fill the gap with a guess.
+- **A named change applies everywhere it applies,** in the same pass — not only
+  in the one place she pointed at.
+- **Text must be easy to read.** No type over busy parts of a photo, no pale
+  labels, no washed-out images behind copy.
+- **Short answers.** Do the thing and show it. No explanations of why unless
+  she asks.
+
+---
+
 ## Page: Recovery, Motherhood + Connection After Teen Placement
 
 ### Hero
